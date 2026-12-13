@@ -2,6 +2,8 @@
 
 A small browser game. Your dot circles around two rings. Red dots come at you. Press space or tap to jump to the other ring and dodge them. Every dot you pass is a point, and the game gets faster as you go.
 
+**Play it live:** https://vikaskapuganti.github.io/orbit-switch/
+
 ![Orbit Switch screenshot](screenshot.jpg)
 
 ## How to play
